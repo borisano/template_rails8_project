@@ -14,6 +14,10 @@ gem "importmap-rails"
 gem "turbo-rails"
 # Hotwire's modest JavaScript framework [https://stimulus.hotwired.dev]
 gem "stimulus-rails"
+# Compile Dart Sass to CSS [https://github.com/rails/dartsass-rails]
+gem "dartsass-rails"
+# Bootstrap for styling [https://getbootstrap.com/]
+gem "bootstrap", "~> 5.3"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
